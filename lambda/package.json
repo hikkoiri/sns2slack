@@ -9,6 +9,6 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@types/aws-lambda": "^8.10.163"
+    "@types/aws-lambda": "^8.10.165"
   }
 }
